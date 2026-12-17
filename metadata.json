@@ -1,0 +1,6 @@
+{
+  "name": "Knight AI",
+  "description": "Knight Rider inspired Tesla-style AI voice cockpit with Gemini AI, FishAudio voice synthesis, and illuminated vehicle telemetry.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
